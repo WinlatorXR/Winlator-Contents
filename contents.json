@@ -105,6 +105,13 @@
   },
 
   {
+    "type": "Runtime",
+    "verName": "Ubisoft Connect",
+    "verCode": "1",
+    "remoteUrl": "https://static3.cdn.ubi.com/orbit/launcher_installer/UbisoftConnectInstaller.exe"
+  },
+
+  {
     "type": "Wine",
     "verName": "wine-9.20-x86_64",
     "verCode": "1",
