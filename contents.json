@@ -91,17 +91,17 @@
   },
   
   {
-  "type": "Runtime",
-  "verName": "Wine Mono 11.3.0 x86",
-  "verCode": "1",
-  "remoteUrl": "https://dl.winehq.org/wine/wine-mono/11.3.0/wine-mono-11.3.0-x86.msi"
-},
+    "type": "Runtime",
+    "verName": "Wine Mono 11.3.0 x86",
+    "verCode": "1",
+    "remoteUrl": "https://dl.winehq.org/wine/wine-mono/11.3.0/wine-mono-11.3.0-x86.msi"
+  },
   
   {
-  "type": "Runtime",
-  "verName": "Wine Mono 11.3.0 arm64",
-  "verCode": "1",
-  "remoteUrl": "https://dl.winehq.org/wine/wine-mono/11.3.0/wine-mono-11.3.0-arm64.msi"
+    "type": "Runtime",
+    "verName": "Wine Mono 11.3.0 arm64",
+    "verCode": "1",
+    "remoteUrl": "https://dl.winehq.org/wine/wine-mono/11.3.0/wine-mono-11.3.0-arm64.msi"
   },
 
   {
@@ -146,28 +146,28 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/Box64/box64-0.3.8.wcp"
   },
 
-    {
+  {
     "type": "Box64",
     "verName": "0.3.9",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/Box64/box64-0.3.9.wcp"
   },
 
-      {
+  {
     "type": "Box64",
     "verName": "0.4.1-fix",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/Box64/box64-0.4.1-fix.wcp"
   },
 
-        {
+  {
     "type": "Box64",
     "verName": "0.4.2-fix",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/Box64/box64-0.4.2-fix.wcp"
   },
 
- {
+  {
     "type": "Box64",
     "verName": "0.4.4",
     "verCode": "1",
@@ -175,38 +175,38 @@
   },
   
   {
-  "type": "WOWBox64",
-  "verName": "0.3.7-5768989",
-  "verCode": "1",
-  "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/WowBox64-0.3.7-5768989.wcp"
+    "type": "WOWBox64",
+    "verName": "0.3.7-5768989",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/WowBox64-0.3.7-5768989.wcp"
   },
 
   {
-  "type": "WOWBox64",
-  "verName": "0.3.9-056999e",
-  "verCode": "1",
-  "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/WOWBox64-0.3.9-056999e.wcp"
+    "type": "WOWBox64",
+    "verName": "0.3.9-056999e",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/WOWBox64-0.3.9-056999e.wcp"
   },
 
   {
-  "type": "WOWBox64",
-  "verName": "0.4.1-fix",
-  "verCode": "1",
-  "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/WOWBox64-0.4.1-fix.wcp"
+    "type": "WOWBox64",
+    "verName": "0.4.1-fix",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/WOWBox64-0.4.1-fix.wcp"
   },
 
-    {
-  "type": "WOWBox64",
-  "verName": "0.4.2",
-  "verCode": "1",
-  "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/wowbox64-0.4.2.wcp"
+  {
+    "type": "WOWBox64",
+    "verName": "0.4.2",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/wowbox64-0.4.2.wcp"
   },
 
- {
-  "type": "WOWBox64",
-  "verName": "0.4.4",
-  "verCode": "1",
-  "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/Wowbox64-0.4.4.wcp"
+  {
+    "type": "WOWBox64",
+    "verName": "0.4.4",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/WOWBox64/Wowbox64-0.4.4.wcp"
   },
 
   {
@@ -237,14 +237,14 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/DXVK/dxvk-1.10.3-async.wcp"
   },
   
-    {
+  {
     "type": "DXVK",
     "verName": "11.1-sarek-async",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/DXVK/dxvk-11.1-sarek-async.wcp"
   },
 
- {
+  {
     "type": "DXVK",
     "verName": "1.12.0-sarek",
     "verCode": "1",
@@ -293,7 +293,7 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/DXVK/dxvk-2.6-2-gplasync.wcp"
   },
 
-    {
+  {
     "type": "DXVK",
     "verName": "2.6.2-arm64ec-gplasync",
     "verCode": "0",
@@ -314,18 +314,25 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/DXVK/dxvk-2.7.1-arm64ec-gplasync-fix-leegao.wcp"
   },
 
-   {
+  {
     "type": "DXVK",
     "verName": "3.1-a6xx",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/DXVK/dxvk-3.1-a6xx.wcp"
   },
 
-   {
+  {
     "type": "DXVK",
     "verName": "3.1-arm64ec-gplasync",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/DXVK/dxvk-gplasync-arm64ec-3.1.1-1.wcp"
+  },
+
+  {
+    "type": "DXVK",
+    "verName": "3.2.1-arm64ec",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/DXVK/dxvk-3.2.1-arm64ec.wcp"
   },
  
   {
@@ -376,20 +383,22 @@
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2511.wcp"
   },
-{
+
+  {
     "type": "FEXCore",
     "verName": "2512",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2512.wcp"
   },
   
-{
+  {
     "type": "FEXCore",
     "verName": "2601",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2601.wcp"
   },
-{
+
+  {
     "type": "FEXCore",
     "verName": "2601-aabdded-nightly",
     "verCode": "1",
@@ -410,7 +419,6 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2604.wcp"
   },
 
-  
   {
     "type": "FEXCore",
     "verName": "2605",
@@ -418,36 +426,35 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2605.wcp"
   },
 
-
-{
+  {
     "type": "FEXCore",
     "verName": "2607",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2607.wcp"
   },
 
- {
+  {
     "type": "FEXCore",
     "verName": "2608",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2608.wcp"
   },
 
- {
+  {
     "type": "FEXCore",
     "verName": "2609",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2609.wcp"
   },
 
- {
+  {
     "type": "FEXCore",
     "verName": "2610",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2610.wcp"
   },
 
- {
+  {
     "type": "FEXCore",
     "verName": "2610-nightly",
     "verCode": "1",
@@ -460,22 +467,29 @@
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2611.wcp"
   },
+
+  {
+    "type": "FEXCore",
+    "verName": "2612",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2612.wcp"
+  },
  
-{
+  {
     "type": "VKD3D",
     "verName": "2.7-proton",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/VKD3D/vkd3d-proton-2.7.wcp"
   },
 
-{
+  {
     "type": "VKD3D",
     "verName": "2.9-proton",
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/VKD3D/vkd3d-proton-2.9.wcp"
   },
 
-{
+  {
     "type": "VKD3D",
     "verName": "2.12-proton",
     "verCode": "1",
@@ -517,6 +531,14 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/VKD3D/vkd3d-3.0.1-Gamesir.wcp"
   },
   
+
+  {
+    "type": "VKD3D",
+    "verName": "3.2-arm64sc",
+    "verCode": "0",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/VKD3D/vkd3d-3.2-arm64sc.wcp"
+  },
+  
   {
     "type": "Goldberg",
     "verName": "Goldberg Steam Emulator 2026_08_23",
@@ -524,7 +546,7 @@
     "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/releases/download/Goldberg/GBE_Goldberg_Regular-2026_08_23-1.wcp"
   },
 
-   {
+  {
     "type": "Goldberg",
     "verName": "Goldberg ColdClientLoader 2026_09_27",
     "verCode": "1",
@@ -559,7 +581,7 @@
     "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/releases/download/OXRWXR_%26_OpenComposite/OpenComposite_v34.wcp"
   },
 
-   {
+  {
     "type": "Mod",
     "verName": "FarCryVR-Dawn-0.3",
     "verCode": "3",
@@ -567,12 +589,11 @@
     "game": "Far Cry"
   },
 
-    {
+  {
     "type": "Mod",
     "verName": "BFVR-Quest-Dawn-Beta3",
     "verCode": "3",
     "remoteUrl": "https://github.com/SgtBilko76/Battlefield-1942-WinlatorXR/releases/download/quest-beta3/BFVR-Quest-Dawn-Beta3.zip",
     "game": "Battlefield 1942"  
   }
-
 ]
