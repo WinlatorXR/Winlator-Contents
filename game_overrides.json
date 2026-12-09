@@ -459,6 +459,14 @@
       "source": "WinlatorXR"
     },
     {
+      "label": "Render on the main thread (Unity's render thread reads garbage commands under FEXCore and the game crashes at the save menu)",
+      "args": "-force-gfx-direct",
+      "games": {
+        "1803840": "Lucky's Tale VR"
+      },
+      "source": "WinlatorXR"
+    },
+    {
       "label": "Set up as a PC VR game (it is not detected as one)",
       "pcvr": true,
       "games": {
