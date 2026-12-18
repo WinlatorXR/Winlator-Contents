@@ -594,6 +594,29 @@
     "verName": "BFVR-Quest-Dawn-Beta3",
     "verCode": "3",
     "remoteUrl": "https://github.com/SgtBilko76/Battlefield-1942-WinlatorXR/releases/download/quest-beta3/BFVR-Quest-Dawn-Beta3.zip",
-    "game": "Battlefield 1942"  
+    "game": "Battlefield 1942"
+  },
+
+  {
+    "type": "Groups",
+    "groups": [
+      { "title": "Quest 3 and PICO 4 Ultra", "tab": "Drivers", "headsets": ["QUEST_3", "PICO_4_ULTRA"], "items": ["*Quest3*", "*Pico4Ultra*"] },
+
+      { "title": "PC VR", "tab": "Proton", "items": ["*wxr-vr*"] },
+      { "title": "Arm64EC", "tabs": ["Wine", "Proton"], "items": ["*arm64ec*"] },
+      { "title": "x86_64", "tabs": ["Wine", "Proton"], "items": ["*x86_64*"] },
+
+      { "title": "Visual C++", "tab": "Runtime", "items": ["Visual C++*"] },
+      { "title": ".NET and Wine Mono", "tab": "Runtime", "items": ["*.NET*", "Wine Mono*"] },
+
+      { "title": "DXVK 3", "tab": "DXVK", "items": ["3.*"] },
+      { "title": "DXVK 2", "tab": "DXVK", "items": ["2.*"] },
+      { "title": "DXVK 1, for older games", "tab": "DXVK", "items": ["1.*", "11.1*"] },
+
+      { "title": "VKD3D 3", "tab": "VKD3D", "items": ["3.*", "*-3.*"] },
+      { "title": "VKD3D 2", "tab": "VKD3D", "items": ["2.*"] },
+
+      { "title": "Nightly builds", "tab": "FEXCore", "items": ["*nightly*"] }
+    ]
   }
 ]
