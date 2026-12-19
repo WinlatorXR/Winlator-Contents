@@ -498,7 +498,8 @@
       "label": "Use the Oculus Touch controller type",
       "pcvrController": "/oculus/touch_controller",
       "games": {
-        "1036260": "Journey for Elysium"
+        "1036260": "Journey for Elysium",
+        "552440": "The Talos Principle VR"
       },
       "source": "WinlatorXR"
     },
