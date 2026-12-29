@@ -1,0 +1,11 @@
+{
+  "template": { "steamId": 0, "name": "Game name", "status": "Playable", "notes": "Up to 200 characters" },
+  "games": [
+    { "steamId": 620980, "name": "Beat Saber", "status": "Playable", "notes": "Disable MSAA in the game's settings." },
+    { "steamId": 396750, "name": "Everspace", "status": "Playable", "notes": "Needs the -VR launch argument. Use gamepad mode or a connected controller. Set the game's graphics to low outside VR first." },
+    { "steamId": 517160, "name": "Richie's Plank Experience", "status": "Playable", "notes": "Roomscale game, so no thumbstick movement is expected." },
+    { "steamId": 450390, "name": "The Lab", "status": "Playable", "notes": "Some levels do not load." },
+    { "steamId": 348250, "name": "Google Earth VR", "status": "Playable with hacks", "notes": "Needs the latest OXRWXR and OpenComposite from the Downloader, and the suggested fixes in the shortcut settings." },
+    { "steamId": 667970, "name": "VTOL VR", "status": "Don't start", "notes": "" }
+  ]
+}
