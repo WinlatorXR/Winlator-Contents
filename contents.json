@@ -47,6 +47,12 @@
     "verCode": "7",
     "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/releases/download/proton-builds/proton-11.0-2-arm64ec-wxr-vr.wcp"
   },
+  {
+    "type": "ProtonEAT",
+    "verName": "11-WXR-arm64ec",
+    "verCode": "28",
+    "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/releases/download/proton-builds/proton-11-WXR-arm64ec-28.wcp"
+  },
 
   {
     "type": "Runtime",
@@ -602,7 +608,7 @@
     "groups": [
       { "title": "Quest 3 and PICO 4 Ultra", "tab": "Drivers", "headsets": ["QUEST_3", "PICO_4_ULTRA"], "items": ["*Quest3*", "*Pico4Ultra*"] },
 
-      { "title": "PC VR", "tab": "Proton", "items": ["*wxr-vr*"] },
+      { "title": "PC VR", "tab": "Proton", "items": ["*WXR-arm64ec*", "*wxr-vr*"] },
       { "title": "Arm64EC", "tabs": ["Wine", "Proton"], "items": ["*arm64ec*"] },
       { "title": "x86_64", "tabs": ["Wine", "Proton"], "items": ["*x86_64*"] },
 
