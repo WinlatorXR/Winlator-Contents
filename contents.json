@@ -19,27 +19,6 @@
     "verCode": "1",
     "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/raw/refs/heads/main/DXVK/vegas-1.11.2-3299d2a.wcp"
   },
-  
-  {
-    "type": "Wine",
-    "verName": "proton-wine-10.0-4-arm64ec",
-    "verCode": "0",
-    "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/releases/download/proton-builds/proton-wine-10.0-4-arm64ec.wcp.xz"
-  },
-
-  {
-    "type": "Wine",
-    "verName": "proton-wine-10.0-4-x86_64",
-    "verCode": "0",
-    "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/releases/download/proton-builds/proton-wine-10.0-4-x86_64.wcp.xz"
-  },
-
-  {
-    "type": "Wine",
-    "verName": "proton-11.0-2-arm64ec-sdk28",
-    "verCode": "0",
-    "remoteUrl": "https://github.com/WinlatorXR/Winlator-Contents/releases/download/proton-builds/proton-11.0-2-arm64ec-sdk28.wcp"
-  },
 
   {
     "type": "Proton",
